@@ -1,0 +1,20 @@
+{
+  "feishu": {
+    "app_id": "【获取你自己的】",
+    "app_secret": "【获取你自己的】",
+    "app_token": "【获取你自己的】",
+    "table_id": "【获取你自己的】",
+    "view_id": "【获取你自己的】",
+    "gallery_view_id": "【获取你自己的】",
+    "user_open_id": "【获取你自己的】",
+    "table_url": "【获取你自己的多维表格完整URL】"
+  },
+  "chrome": {
+    "executable_path": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+  },
+  "cookie_db": "【获取你自己的Cookie数据库路径，参考README.md】",
+  "search_keyword": "AI工具",
+  "max_items_per_platform": 10,
+  "date_filter_days": 7,
+  "output_dir": "/tmp"
+}

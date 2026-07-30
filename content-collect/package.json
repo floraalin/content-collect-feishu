@@ -1,0 +1,17 @@
+{
+  "name": "ai-tools-collection-skill",
+  "version": "1.0.0",
+  "description": "AI工具热点采集 Skill - 自动采集B站/小红书/抖音AI工具热点内容，写入飞书多维表格",
+  "type": "module",
+  "scripts": {
+    "collect": "node collect_all.mjs",
+    "upload-covers": "node upload_covers.mjs",
+    "notify": "node send_feishu_notification.mjs",
+    "all": "node collect_all.mjs && node upload_covers.mjs && node send_feishu_notification.mjs"
+  },
+  "dependencies": {
+    "puppeteer-core": "^21.0.0",
+    "puppeteer-extra": "^3.3.0",
+    "puppeteer-extra-plugin-stealth": "^2.11.0"
+  }
+}
